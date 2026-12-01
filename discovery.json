@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://columnists-markets-linear-adventures.trycloudflare.com/",
-    "published_at": "2026-11-19T17:23:42+01:00",
+    "server": "https://tested-hour-decades-genres.trycloudflare.com/",
+    "published_at": "2026-12-01T19:31:04+01:00",
     "packages": {
       "android": {
-        "url": "https://columnists-markets-linear-adventures.trycloudflare.com/instalar/android.apk",
+        "url": "https://tested-hour-decades-genres.trycloudflare.com/instalar/android.apk",
         "sha256": "0ff2743364883f369e4bcfb27f88a6de084a1ca2869ff1ac69b364290f5f4e22",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://columnists-markets-linear-adventures.trycloudflare.com/instalar/windows.exe",
+        "url": "https://tested-hour-decades-genres.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "JBqFGdsnNQWUxu4KgFOfJcI9XvEeC7v6oTYBJ3YTUMgvTvbbCSUEj31gVekwjWAXp1ZhpNVaY0KQnYY+k1G3spAea5j7tVTacLhV9WzVi1Qbi97Lw76Leh5ut+5EmyfKPQNlJVB1XYrHshSpahtC/lzbBoJmWnvqDfM6VsJDydWjpotkgSTIT2ACOU9BxkVtMKLIM+WX67197RwPZhAY35z38wRfCCnsv4ASzGE/+TO1qSRkAwxJCqvw/C9zVlVUyITPl82JNfn+Tzfzt29ouAuAaBufpD8r6tD8T6XnFx87OOoRLFpeVAkGB2cPkyI9CklJG2dsZTzZ7214xbco9ZvKnM42f/sym3vszWPdiv0toDLWxQs6hnWg4R5pnoETiVnHyrLwsVNZt97rDQWjMTPngC4aAa8NO84zBKUsW7jatgj0pen4Qy3nY6qh3vSV3+x0tEmziX33t8KhwhcU645vbfkORvdH8qLxvvJTqdL5jbpXjrRqB4Zyl4YG4roR"
+  "signature": "upZTlMkOBldS+fcIjlo52lppVr+WAKdW2KkzZSBENUFw9HA7TDBGUQa+ijd2WC8SsCveXx+/IWmQRK7wiAmXYaUzMMOsTlFBZVYDcHJXXCuYtV/0+Q3DV+Tf4IrDkD63SZtCWOjKJhtKYwP4zNAN+HggLRuTJAXRzSgoMnpEz8qRMT2xYbNQnXlvaZ/QihL7r1tjbD95yNRc8rMJmHBv8JVcThsvlCgoslUgsJF6XjVkbT9rGnXpUi+mnGl3y39RDK9pbVeCgCr9C6INglTrt6KcsnDY2IemC6ZbptstxYSrJn+yBoiPtBwpr0HQxdUzZSl+eIhKrCJl1BAsiC5bnZuYY37SOaeHrPAxmJ87nEu9dD6yDaxuq2yRZiXIe2u1I9oOYRs01BNdAeDQmlqLtNSxhT2s3zK1RORzQGYwrj1ODSOQpoRagdE6bzrGtETkiSA/q8dlY05boMKM+O6YJAvj9Q8Vsht7wZP6QZb5Y4yIzBOv3AkJx8IpJcmhyHps"
 }
