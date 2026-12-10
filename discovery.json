@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://tested-hour-decades-genres.trycloudflare.com/",
-    "published_at": "2026-12-01T19:31:04+01:00",
+    "server": "https://tropical-shuttle-excerpt-verification.trycloudflare.com/",
+    "published_at": "2026-12-10T15:58:03+01:00",
     "packages": {
       "android": {
-        "url": "https://tested-hour-decades-genres.trycloudflare.com/instalar/android.apk",
+        "url": "https://tropical-shuttle-excerpt-verification.trycloudflare.com/instalar/android.apk",
         "sha256": "0ff2743364883f369e4bcfb27f88a6de084a1ca2869ff1ac69b364290f5f4e22",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://tested-hour-decades-genres.trycloudflare.com/instalar/windows.exe",
+        "url": "https://tropical-shuttle-excerpt-verification.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "upZTlMkOBldS+fcIjlo52lppVr+WAKdW2KkzZSBENUFw9HA7TDBGUQa+ijd2WC8SsCveXx+/IWmQRK7wiAmXYaUzMMOsTlFBZVYDcHJXXCuYtV/0+Q3DV+Tf4IrDkD63SZtCWOjKJhtKYwP4zNAN+HggLRuTJAXRzSgoMnpEz8qRMT2xYbNQnXlvaZ/QihL7r1tjbD95yNRc8rMJmHBv8JVcThsvlCgoslUgsJF6XjVkbT9rGnXpUi+mnGl3y39RDK9pbVeCgCr9C6INglTrt6KcsnDY2IemC6ZbptstxYSrJn+yBoiPtBwpr0HQxdUzZSl+eIhKrCJl1BAsiC5bnZuYY37SOaeHrPAxmJ87nEu9dD6yDaxuq2yRZiXIe2u1I9oOYRs01BNdAeDQmlqLtNSxhT2s3zK1RORzQGYwrj1ODSOQpoRagdE6bzrGtETkiSA/q8dlY05boMKM+O6YJAvj9Q8Vsht7wZP6QZb5Y4yIzBOv3AkJx8IpJcmhyHps"
+  "signature": "oYf0ZqgDbvIRfC4TDJiljtuOE+fmK2F5Fon+v/n/bSxcIhNxkvhCfZFEVeVb406nzQPJ+rqk2CImrjRCCtv5dm/rl6d5LU5J205biStVlT85g2QpMXpEasCB/ZHVZ1Rm546Obti+aFGjhCoxDtSW9jRESYM9RTLLq5MufW8pKWic8HKkExaFCDfJycRcPhjYAUxSiYmfBCxlQhew5dHhOyf5oJbIaEbFdXPdFLhBE51WKPwpiHYDQfDMuE6PCki/vYjZa6lb9jqCYEUNirWFyilkgPd+ClbgpIYOS5OnvHG9M/bUvtCc8AzN7c84XMa4O29am0RkV9ajzWMMb3BEo7yCtFvHf0rR5oMH93rx34vrWD+vo53JUymcQrBln10xWm1eiFmhEeASYIPs+bzmTVd8dwzi79jloHf+H+TZ1FneNmFH+6cb7Yge61aM0mURPcx4o5l1Axa2qgHHoW0P6aXa3R63s/Fjp26UHAadxL2arp9q0XN1m73zuwfpNQqc"
 }
