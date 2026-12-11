@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://tropical-shuttle-excerpt-verification.trycloudflare.com/",
-    "published_at": "2026-12-10T15:58:03+01:00",
+    "server": "https://daughters-flight-storage-apt.trycloudflare.com/",
+    "published_at": "2026-12-11T19:30:46+01:00",
     "packages": {
       "android": {
-        "url": "https://tropical-shuttle-excerpt-verification.trycloudflare.com/instalar/android.apk",
+        "url": "https://daughters-flight-storage-apt.trycloudflare.com/instalar/android.apk",
         "sha256": "0ff2743364883f369e4bcfb27f88a6de084a1ca2869ff1ac69b364290f5f4e22",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://tropical-shuttle-excerpt-verification.trycloudflare.com/instalar/windows.exe",
+        "url": "https://daughters-flight-storage-apt.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "oYf0ZqgDbvIRfC4TDJiljtuOE+fmK2F5Fon+v/n/bSxcIhNxkvhCfZFEVeVb406nzQPJ+rqk2CImrjRCCtv5dm/rl6d5LU5J205biStVlT85g2QpMXpEasCB/ZHVZ1Rm546Obti+aFGjhCoxDtSW9jRESYM9RTLLq5MufW8pKWic8HKkExaFCDfJycRcPhjYAUxSiYmfBCxlQhew5dHhOyf5oJbIaEbFdXPdFLhBE51WKPwpiHYDQfDMuE6PCki/vYjZa6lb9jqCYEUNirWFyilkgPd+ClbgpIYOS5OnvHG9M/bUvtCc8AzN7c84XMa4O29am0RkV9ajzWMMb3BEo7yCtFvHf0rR5oMH93rx34vrWD+vo53JUymcQrBln10xWm1eiFmhEeASYIPs+bzmTVd8dwzi79jloHf+H+TZ1FneNmFH+6cb7Yge61aM0mURPcx4o5l1Axa2qgHHoW0P6aXa3R63s/Fjp26UHAadxL2arp9q0XN1m73zuwfpNQqc"
+  "signature": "NS2/mtpE2KhRK+f90WbqLDaQqeETG5NE1z9eFS2pzh0AZd3k/KTBOuwyhUK6b6xvDfT4DCd3jwW9a5x+L91M4MO4x0o25z4ZzV99pc60xRe5+BtYUQdYwT/vGlsblOPmq97BNiEscXCq4WMBmQIVINDIjbBSG1IXvt40L//zrx4piPgnezSg5PUIiB5v3w18EBFkmp7phf9TpcWeYY5HxTBKRjjYy1ikMXUQeIMGFLwGDmVxuXGYgV4sC88j7XO38rNxnMOe3y2s/epL1kvN/wx+pQc6RwTAP3o+r1tHRbm+uv1lF8G8L01hN5+F2IFPh/Z8dherOAG1wE5EAK3XLJ51j3NzRZLxijhDl67aw39pfK/d3FmW/bTkoapkSqkrT5o11axOMAOMSZ7dEG0wrghxs0QghOFkY6nRo05nlHKGmeAeYGC4yc9dwMbNY1DnTa3Cfsk4amx5HOSqwTk2Fo2Bv++rlAv7WZlZXT+vxXY8a1deFK634ESS9zdyyaTT"
 }
