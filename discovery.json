@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://ser-deal-hat-premier.trycloudflare.com/",
-    "published_at": "2026-12-20T20:26:43+01:00",
+    "server": "https://sufficient-mileage-dress-truck.trycloudflare.com/",
+    "published_at": "2026-12-20T20:34:42+01:00",
     "packages": {
       "android": {
-        "url": "https://ser-deal-hat-premier.trycloudflare.com/instalar/android.apk",
-        "sha256": "0ff2743364883f369e4bcfb27f88a6de084a1ca2869ff1ac69b364290f5f4e22",
+        "url": "https://sufficient-mileage-dress-truck.trycloudflare.com/instalar/android.apk",
+        "sha256": "f3a9e4e39bdd28a49de4361a3d1db3c103d58c11c353c58568a92736fb1906de",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://ser-deal-hat-premier.trycloudflare.com/instalar/windows.exe",
+        "url": "https://sufficient-mileage-dress-truck.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "r3Rj15+wSg2GdxAsAMS+tgdXbfJDtJgvXoq5eOQL5l7mfqW92CvdwS8RLNY7vuShjeX5vii3iAiZx8cQ7RRsMhWL8+5Cc2+7NGuPt3sQQCKTJrHval3gWQ8avn7v1e80gxw08n7nZc0xEloiWt6jAHR+ApyIECHmQnEzv2aJjHEQP3bXTeliVIRbbzE+gX2bNZh0ExeiKlhJtjCeu4bo7+tU7MdzvUKP1o0dcUMgVb76uEA1J513ygVRP1qQ0p2GtVx1vtLTM5hnnNz3CUBNu3a9L0g+Ozw3wqKal1Jp30m4HenzdJ0fQCH7mI5fFAr7FOzhwN71tHJ7Duyi+eOTq+hMj1QW8TylXFUNZ+tTN15zKEJ/YEXh82l017eCdOQuxaZLKWiQGH3Dy917ZLDzY02AmBE6EOrinZ/z124jVJhcvQmxuyN1l7GGO7wzJNjK4b7PTPhVxDHeG1q5PobDgm0CK1Mz4qyjCck4nvRUQSsj7zcLnr86ffznXvj5Roo+"
+  "signature": "QHYpJkCTDRRx1RPIdYEihP05a2mW3Psv7FpTQoErc1VqMRwtlx+Qr4w2eluni6p8t8WFAheBicjZMSOeQLXqXpwjiJNLKnzahkJRbSfC/tiQNCCJk1/pZF8w+6wZVRZy/U9ihOHIsAcRrObj6d4GlnW2OTwwMazbQpH342wSZAhZmEsaMWQwyexAcrXkniVkkK7Jg1E7kGybBJ0ft2F5+wU0NRdIVHV4qwsekrrPEWcXGaw8DZK84CJao6ik9mVyK2fuSrHwVF2DiPzj4sogUp60sWV25aavTPfojJwhbvRiZC0jHY4O3aPDmyqRj+8islfeoUsg7aA4hIuTFcd0mOelw/sNQQch0rt0zEaBmVJbgCKf3WQ+gF594KvhsuSchcXhpADoW0NY68VmlYJrC50uxbY3hnFEws1qa2U/v0zes94nWpjg71ZVtj8tszKcX4ebGcNcLAcy5nZs/80MnNbBtywa6PEAjQRhnJygO3rcA6xyAp9qfbjx/NX05MiI"
 }
