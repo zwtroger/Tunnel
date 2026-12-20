@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://resulting-earl-sports-winners.trycloudflare.com/",
-    "published_at": "2026-12-20T15:35:29+01:00",
+    "server": "https://reforms-influences-include-penn.trycloudflare.com/",
+    "published_at": "2026-12-20T15:56:53+01:00",
     "packages": {
       "android": {
-        "url": "https://resulting-earl-sports-winners.trycloudflare.com/instalar/android.apk",
+        "url": "https://reforms-influences-include-penn.trycloudflare.com/instalar/android.apk",
         "sha256": "0ff2743364883f369e4bcfb27f88a6de084a1ca2869ff1ac69b364290f5f4e22",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://resulting-earl-sports-winners.trycloudflare.com/instalar/windows.exe",
+        "url": "https://reforms-influences-include-penn.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "fxSYHoAwPWncoGAQaFzKViDkvqbDe/7eUiJjUP/BXfHs9RtlokgH/gOxodrDCbC8LUOvo/UGMTi9kZA+8ARUArguqJKo3BKQoHmqNviLue+Om059SmxJmgYzZfPskTXhYZGaK/O7dbHPVs9oFfxBaPWA2e9lzeFnri1wL7uTcZ+vo5A5PQyby1rMaEZFui4HFS8G6KJeaziC6Kb+0mY9f/r1ezRqMloG0g6wgMCva4+3SowZQHfRsHs5ZWygiA0/9NHfmMzlbO9bfrtTjs3Ru1Rx7wyBotf3EZMla9q9DXBWpFvUWCXSqzE4M1D9weZQJXLebv18wQdN0NbB87xkcToYkeAiaH+2o5EBUO4vN3J8iPbIeL2v/pKGDIxlXar7NU8CZ2xbwMaong1qCS5v2bpg96oCMKFMFfsiiSwQv/uHK7t5Tj1B0PLWTaRAYsBSwGHkxwN0bJRTxpE9vYapGXNJLV+nhNyow+QwGRZ1DIt386MaSb5u8W4tdtMrbNbL"
+  "signature": "X8Km50vIyZuhR+qNv+0JqMCQUhguvSoyYdHQgzN1NmEdD6j72kPgxlxUdUuntkORUtoeXVtZ3+0vdXqkKNu+bDV8sKL8orXtpPYp3dMB5+26UcXdqTIPupeitim36EASOqFZYs+IkBjMjhYa+PS5JKp/vw0fCmv2gLffLQtKFbC4VrRdFHjKPVyNDOwRe+ZZSGbUgn5U0HRqz3a+OUDfzY7c0+EtOmUIP5XSJFYlhk9hJLtse+gNdpYJgMZ7kgr+Hv/7amROpRRNU3q+8HMmc2g4vo11uGRqHeJeVuuAw/l041Kv4zf8scNpzZNoYev7GWHjtWsokeF7Nvn5hl/+1sEg83vu+HcJuTDrBQPNLmfCKvwu3E6UhlBnhaecL6Xqh12Z98MZeA4Vqx4P2auwdw50p7hoTvNF2/sHwJecaH2DMbhEsrTVWpvVJoLjc3MEttfd/EPhd+C/MgMo7cFDmL04kXnui0etElPQdIvi0sifvJggj3dHBTYRlWgrCwQf"
 }
