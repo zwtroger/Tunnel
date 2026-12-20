@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://reforms-influences-include-penn.trycloudflare.com/",
-    "published_at": "2026-12-20T15:56:53+01:00",
+    "server": "https://ser-deal-hat-premier.trycloudflare.com/",
+    "published_at": "2026-12-20T20:26:43+01:00",
     "packages": {
       "android": {
-        "url": "https://reforms-influences-include-penn.trycloudflare.com/instalar/android.apk",
+        "url": "https://ser-deal-hat-premier.trycloudflare.com/instalar/android.apk",
         "sha256": "0ff2743364883f369e4bcfb27f88a6de084a1ca2869ff1ac69b364290f5f4e22",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://reforms-influences-include-penn.trycloudflare.com/instalar/windows.exe",
+        "url": "https://ser-deal-hat-premier.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "X8Km50vIyZuhR+qNv+0JqMCQUhguvSoyYdHQgzN1NmEdD6j72kPgxlxUdUuntkORUtoeXVtZ3+0vdXqkKNu+bDV8sKL8orXtpPYp3dMB5+26UcXdqTIPupeitim36EASOqFZYs+IkBjMjhYa+PS5JKp/vw0fCmv2gLffLQtKFbC4VrRdFHjKPVyNDOwRe+ZZSGbUgn5U0HRqz3a+OUDfzY7c0+EtOmUIP5XSJFYlhk9hJLtse+gNdpYJgMZ7kgr+Hv/7amROpRRNU3q+8HMmc2g4vo11uGRqHeJeVuuAw/l041Kv4zf8scNpzZNoYev7GWHjtWsokeF7Nvn5hl/+1sEg83vu+HcJuTDrBQPNLmfCKvwu3E6UhlBnhaecL6Xqh12Z98MZeA4Vqx4P2auwdw50p7hoTvNF2/sHwJecaH2DMbhEsrTVWpvVJoLjc3MEttfd/EPhd+C/MgMo7cFDmL04kXnui0etElPQdIvi0sifvJggj3dHBTYRlWgrCwQf"
+  "signature": "r3Rj15+wSg2GdxAsAMS+tgdXbfJDtJgvXoq5eOQL5l7mfqW92CvdwS8RLNY7vuShjeX5vii3iAiZx8cQ7RRsMhWL8+5Cc2+7NGuPt3sQQCKTJrHval3gWQ8avn7v1e80gxw08n7nZc0xEloiWt6jAHR+ApyIECHmQnEzv2aJjHEQP3bXTeliVIRbbzE+gX2bNZh0ExeiKlhJtjCeu4bo7+tU7MdzvUKP1o0dcUMgVb76uEA1J513ygVRP1qQ0p2GtVx1vtLTM5hnnNz3CUBNu3a9L0g+Ozw3wqKal1Jp30m4HenzdJ0fQCH7mI5fFAr7FOzhwN71tHJ7Duyi+eOTq+hMj1QW8TylXFUNZ+tTN15zKEJ/YEXh82l017eCdOQuxaZLKWiQGH3Dy917ZLDzY02AmBE6EOrinZ/z124jVJhcvQmxuyN1l7GGO7wzJNjK4b7PTPhVxDHeG1q5PobDgm0CK1Mz4qyjCck4nvRUQSsj7zcLnr86ffznXvj5Roo+"
 }
