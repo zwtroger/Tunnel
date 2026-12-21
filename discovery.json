@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://sufficient-mileage-dress-truck.trycloudflare.com/",
-    "published_at": "2026-12-20T20:34:42+01:00",
+    "server": "https://faster-andale-trips-liable.trycloudflare.com/",
+    "published_at": "2026-12-21T15:49:35+01:00",
     "packages": {
       "android": {
-        "url": "https://sufficient-mileage-dress-truck.trycloudflare.com/instalar/android.apk",
+        "url": "https://faster-andale-trips-liable.trycloudflare.com/instalar/android.apk",
         "sha256": "f3a9e4e39bdd28a49de4361a3d1db3c103d58c11c353c58568a92736fb1906de",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://sufficient-mileage-dress-truck.trycloudflare.com/instalar/windows.exe",
+        "url": "https://faster-andale-trips-liable.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "QHYpJkCTDRRx1RPIdYEihP05a2mW3Psv7FpTQoErc1VqMRwtlx+Qr4w2eluni6p8t8WFAheBicjZMSOeQLXqXpwjiJNLKnzahkJRbSfC/tiQNCCJk1/pZF8w+6wZVRZy/U9ihOHIsAcRrObj6d4GlnW2OTwwMazbQpH342wSZAhZmEsaMWQwyexAcrXkniVkkK7Jg1E7kGybBJ0ft2F5+wU0NRdIVHV4qwsekrrPEWcXGaw8DZK84CJao6ik9mVyK2fuSrHwVF2DiPzj4sogUp60sWV25aavTPfojJwhbvRiZC0jHY4O3aPDmyqRj+8islfeoUsg7aA4hIuTFcd0mOelw/sNQQch0rt0zEaBmVJbgCKf3WQ+gF594KvhsuSchcXhpADoW0NY68VmlYJrC50uxbY3hnFEws1qa2U/v0zes94nWpjg71ZVtj8tszKcX4ebGcNcLAcy5nZs/80MnNbBtywa6PEAjQRhnJygO3rcA6xyAp9qfbjx/NX05MiI"
+  "signature": "YbjZco3oAK18b7RaL3tzHtHwKur+/7DF1fNIISSV/jIdK9kV0Ku6zL1QCySyYwxyOOasT1y3XV6YaWErGh9PZ9tqf1jOGmFdKt2pY/4RR0w2QxWD8TKM4NQhHKJr5jQS60cT1vUckvDkhek6rJlVt1TyA5BhSaOtcYS5d78VKwkSniwrlZLCbRlV9J2jv/kouLx/8+N/6uXbsFuGue9OGPC/ZiqSETz4nguwgtE7aVguFFR9c6wXL2Az7ZrU5gxD+N2ZfL1OeU+yvB+KCUx8tCdwM/gOxHUM4J8AFkb6TnKI4nqXbaR221XtCZxTjjibQho/zkP/djjKU9WZmEhjZ0Y0UU3LxFLmlaqHMTACIEz6221hEWHv4W0ROq2BivjM29ck6BC/6JpdnH1ri7vRTjCTTLG8qADu3LR10B8vFfoJJI+0K7co3V42A6S1CQAT3oJ45jj+dt5BFA3E0rjKXPKtYGls8bG9JWRSa5E8Oiv79RFypAxaHMof0GAqpC22"
 }
