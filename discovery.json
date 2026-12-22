@@ -3,20 +3,20 @@
   "payload": {
     "product": "Zewatech Plantas",
     "version": "0.2.3",
-    "server": "https://bon-continuity-counseling-restaurant.trycloudflare.com/",
-    "published_at": "2026-12-22T09:30:41+01:00",
+    "server": "https://sleeps-sewing-northeast-much.trycloudflare.com/",
+    "published_at": "2026-12-22T09:33:31+01:00",
     "packages": {
       "android": {
-        "url": "https://bon-continuity-counseling-restaurant.trycloudflare.com/instalar/android.apk",
+        "url": "https://sleeps-sewing-northeast-much.trycloudflare.com/instalar/android.apk",
         "sha256": "f3a9e4e39bdd28a49de4361a3d1db3c103d58c11c353c58568a92736fb1906de",
         "bytes": 6016712
       },
       "windows": {
-        "url": "https://bon-continuity-counseling-restaurant.trycloudflare.com/instalar/windows.exe",
+        "url": "https://sleeps-sewing-northeast-much.trycloudflare.com/instalar/windows.exe",
         "sha256": "4ed7fa2998442603e13c07dbdb0b82866933cfc0693bb21274d5859cff9a7eed",
         "bytes": 154708880
       }
     }
   },
-  "signature": "artPF9pJ/lAA/RXpILdC0GbsuFot8AGIHdBOpSQ28yJNj9X6vJ3qG436nDShXvixp81X2qF78A/keFuqo5EkoksDxG9/nM0EvMVP2+t2lHrfSbX/F1Oj+/AX4+NPTCaB1//kRnPkcGqiDJgMi0qB9f/Ik2w/uxQFpRJmWIkAbeiFVXeB8S2vMhY5Ok0YXdHTKVRJzb5IMqsle06XyS6GY14DtBMUzVHQxBQllLjRFVzYY/Rzx1LaZWvO03VdB2i99Bhxe0+S3p/5T29AZPk0PucbZUzD5UUPvoFhPhSYCZEKAquf19st/OMEFRf/Tp9ZNEjbIPQKgNAg16LobcpnwAAjzZNHxgGKbyzYrxi22R8siCkxCTdK2yor/OKtplepGMxz/hy0xdMR2+dWTGHt2v2XTP5BYJRLDi02F53tFB357L9cEp4X8wdFR8pCUK/9Lrad+E2NAJNA0kPZPON0eAfxRLmgu35B8HLUflq8uiCnHoK6H2KyK4vOa1NslLQ7"
+  "signature": "AS2SuZNtleCsBGLq6gl+XJD6VveRCU979eTILt0rWAcqfQZxRUdXVGqgXNut121hZeqz99jyMllHF4ECUXte7TK0dxGk2xgkUN8mYoEvyCHSJahpHQ2TY5LiSzcEXlU8jp3SoOV6B+OCWC2HoCOEAP0yh/2fPmafROHw4yj2Qlld2yHsUHM0bLr1EvXcLyHH1y4hvYqM9Otie6qbQRdnsV9pKjx1FlE0QxMQEjChriQMHphZeKooWL0DGp40T80s4xVxSqgHEQuZIONz+sbFq4gqoevldRXsHOqwy/v7OdcEsjJklHyRuZPGWKVVoEn5lfaKbcGVc1YogNPjIQnAMrsj3WW2G0vmrRAxMIw86Jk5mpOGwaBsmA7YtSA+IvhXBxW9+k/i6jV7vOHaUX6feziHKXHfg3pL/nQGSbo/YXrEw33i4hAbHukV61Ug7/HEa3to6r4sLPQDpqzMyn/AjIYxW3KQysslt7nFLu01Y6fLRHG7MC5SZvedssXaEMNd"
 }
